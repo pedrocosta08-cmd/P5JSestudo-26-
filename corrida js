@@ -1,0 +1,41 @@
+function setup() {
+  createCanvas(400, 400);
+}
+  let xjogador1=0
+  let xjogador2=0
+
+function draw(){
+  background(220);
+textSize(40);
+text('💩',xjogador1,100)
+text('🥲',xjogador2,300)
+rect(350,0,10,400)
+
+xjogador1=xjogador1+random(5);
+xjogador2=xjogador2+random(5);
+
+if (xjogador1 >350) {
+  text("jogador 1 venceu!",20,200)
+  noLoop()
+
+if (xjogador2 >350) {
+  text("jogador 2 venceu!",20,200)
+  noLoop()
+
+  
+  
+
+}
+
+
+
+
+
+
+
+}
+
+  
+  
+  
+}
